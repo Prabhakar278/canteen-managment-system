@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Canteen System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="images/logo.png" alt="Canteen Logo">
+      <h1>Admin Dashboard</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="order.html">Orders</a></li>
+        <li><a href="admin.html" class="active">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="admin-section">
+    <h2>Manage Menu Items</h2>
+    <table class="order-table">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Price (₹)</th>
+          <th>Stock</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Cheese Pizza</td>
+          <td>120</td>
+          <td>25</td>
+          <td>
+            <button>Edit</button>
+            <button class="delete">Delete</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Veg Burger</td>
+          <td>80</td>
+          <td>18</td>
+          <td>
+            <button>Edit</button>
+            <button class="delete">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>Add New Item</h3>
+    <form class="add-item-form">
+      <input type="text" placeholder="Item Name" required>
+      <input type="number" placeholder="Price (₹)" required>
+      <input type="number" placeholder="Stock" required>
+      <button type="submit" class="btn">Add Item</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Campus Canteen | Designed by Prabhakar Kumar Thakur</p>
+  </footer>
+
+</body>
+</html>

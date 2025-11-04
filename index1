@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Canteen Management System</title>
+    <!-- Linking the external CSS file -->
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <h1>Welcome to the Canteen Management System</h1>
+    <p>This is a simple static webpage for managing canteen information.</p>
+
+    <h2>Today's Menu</h2>
+    <ul>
+        <li>Idli with Sambar - ₹30</li>
+        <li>Veg Fried Rice - ₹50</li>
+        <li>Masala Dosa - ₹40</li>
+        <li>Tea / Coffee - ₹15</li>
+    </ul>
+
+    <h2>Contact Us</h2>
+    <p>Email: canteen@university.com</p>
+    <p>Phone: +91 98765 43210</p>
+
+    <footer>
+        <p>© 2025 Canteen Management System</p>
+    </footer>
+</body>
+</html>

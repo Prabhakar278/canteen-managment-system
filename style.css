@@ -1,0 +1,31 @@
+/* General Reset */
+* { margin:0; padding:0; box-sizing:border-box; font-family: 'Poppins', sans-serif; }
+body { background-color:#f9f9f9; color:#333; }
+
+
+/* Header */
+header { background-color:#004d99; color:white; display:flex; justify-content:space-between; align-items:center; padding:15px 30px; }
+header .logo { display:flex; align-items:center; gap:12px; }
+header .logo img { height:50px; width:50px; object-fit:cover; border-radius:6px; }
+nav ul { list-style:none; display:flex; gap:18px; }
+nav ul li a { text-decoration:none; color:white; font-weight:500; }
+nav ul li a.active { text-decoration:underline; }
+
+
+/* Hero */
+.hero { text-align:center; padding:70px 20px; background:linear-gradient(90deg,#007acc,#0099ff); color:white; }
+.hero h2 { font-size:2.2em; margin-bottom:10px; }
+.btn { background-color:#ffcc00; color:#333; padding:10px 20px; border-radius:6px; text-decoration:none; font-weight:700; border:none; cursor:pointer; }
+.btn.cancel { background-color:#ff6666; color:white; }
+
+
+/* Features */
+.features { display:flex; gap:18px; justify-content:center; padding:30px; }
+.feature-card { background:white; padding:18px; border-radius:10px; width:260px; box-shadow:0 4px 10px rgba(0,0,0,0.08); }
+
+
+/* Menu */
+.menu-section { padding:40px 30px; text-align:center; }
+.menu-section h2 { color:#004d99; margin-bottom:20px; }
+.menu-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:22px; max-width:1100px; margin:0 auto; }
+.menu-ite
